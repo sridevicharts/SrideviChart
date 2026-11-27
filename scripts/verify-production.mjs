@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+const expected=JSON.parse(fs.readFileSync('generated/build.json','utf8'));
+const base=process.env.PUBLIC_SITE_URL;
+if(!base || new URL(base).hostname!=='sridevicharts.com' || !base.startsWith('https://')) throw new Error('Set PUBLIC_SITE_URL=https://sridevicharts.com explicitly after approved deployment.');
+const response=await fetch(`${base.replace(/\/$/,'')}/api/status?verify=${Date.now()}`,{cache:'no-store',signal:AbortSignal.timeout(10000)});
+if(!response.ok) throw new Error(`Status endpoint HTTP ${response.status}`);
+const actual=await response.json();if(actual.build!==expected.version) throw new Error('Public build does not match the reviewed local build.');
+if(!actual.version || actual.latest<expected.latest || actual.storage!=='postgres' || !actual.cronConfigured) throw new Error('Saved results, PostgreSQL initialization or cron authorization are not ready.');
+const live=await fetch(`${base.replace(/\/$/,'')}/api/live?read_saved=1`,{cache:'no-store',signal:AbortSignal.timeout(10000)});if(!live.ok)throw new Error('Saved public publication could not be read');const payload=await live.json();if(payload.version!==actual.version) throw new Error('Public live result does not match durable status.');
+console.log('Public build, persisted version and served live result verified.',actual);

@@ -1,0 +1,59 @@
+name: Validate site
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Build static site
+        run: npm run build
+      - name: Test result rules and PostgreSQL persistence
+        run: npm test
+      - name: Check API bundles
+        run: npm run test:deployment
+      - name: Install test browser
+        run: npx playwright install --with-deps chromium
+      - name: Start isolated snapshot preview
+        run: |
+          mkdir -p test-results
+          node scripts/preview.mjs > test-results/preview.log 2>&1 &
+          echo $! > test-results/preview.pid
+          for attempt in {1..30}; do
+            if curl --fail --silent http://127.0.0.1:4173/ > /dev/null; then
+              exit 0
+            fi
+            sleep 1
+          done
+          echo 'Local CI preview did not start.'
+          exit 1
+      - name: Test charts and mobile browser behavior
+        run: npm run test:browser
+      - name: Audit SEO, links, sitemap, robots and 404
+        run: node scripts/audit-launch.mjs
+      - name: Stop snapshot preview
+        if: always()
+        run: |
+          if [ -f test-results/preview.pid ]; then
+            kill "$(cat test-results/preview.pid)" 2>/dev/null || true
+          fi

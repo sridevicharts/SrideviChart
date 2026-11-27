@@ -1,0 +1,93 @@
+{
+  "Sridevi Chart": {
+    "paragraphs": [
+      "This is the Sridevi chart for the day market, the full Sridevi matka chart written down day by day since 2018. Today's result sits at the top, and below it are the full panel chart and jodi chart. The market opens at 11:35 AM and closes at 12:35 PM IST. Results appear after source checks; publication and verification can be delayed."
+    ]
+  },
+  "Sridevi Day Result Today": {
+    "paragraphs": [
+      "(the scoreboard result card sits here: date, open patti, jodi, close patti, status line, week strip)",
+      "(Status line (changes with the day, driven by IST time):",
+      "Before 11:35 AM → Today's result opens at 11:35 AM IST",
+      "After open, before close → Open is out · close at 12:35 PM IST",
+      "After close → Result declared",
+      "Today's Sridevi result is declared in two parts: the open patti at 11:35 AM and the close patti at 12:35 PM IST. This card updates on its own as each one comes in."
+    ]
+  },
+  "Sridevi Panel Chart": {
+    "paragraphs": [
+      "Use the Sridevi panel chart when you want the whole number, not just the jodi. Every day here shows three parts in order: the opening patti, the jodi, then the closing patti. If you have heard it called the patti chart, the pana chart, the matka panel chart or the panel record, it is this same thing under different names.",
+      "Key line (under the chart):",
+      "Two matching digits in a jodi show in red, like 11. A day with stars is a day the market stayed shut."
+    ]
+  },
+  "Sridevi Jodi Chart": {
+    "paragraphs": [
+      "The Sridevi jodi chart strips each day down to the two numbers most people check first. Those two digits are not drawn on their own; the left one is carried from the opening patti and the right one from the closing patti.",
+      "Because the pattis are dropped, a single screen holds many more weeks, which makes this the faster chart for looking back over a long stretch. Switch to the panel chart above on any day you need the pattis in full."
+    ]
+  },
+  "What Is the Sridevi Chart?": {
+    "paragraphs": [
+      "The Sridevi chart is the record of the Sridevi day market — the Sridevi matka chart for the day draw. Every day the market gives one result in three parts: the open patti at 11:35 AM, the jodi, and the close patti at 12:35 PM IST. We write each day's result down, week by week, and that list is this chart.",
+      "There is more than one Sridevi market, so it is easy to land on the wrong one. This page is the day market, which most people just call Sridevi. The evening one is Sridevi Night, and it has its own chart. A day result never shows on the night chart, and a night result never shows here. Looking for the evening result? It's on the Sridevi Night chart."
+    ]
+  },
+  "How to Read the Sridevi Chart": {
+    "paragraphs": [
+      "Each box you see is a single day's result, and all of them follow the same three-number pattern."
+    ],
+    "subsections": [
+      {
+        "title": "The Three Parts of a Result",
+        "paragraphs": [
+          "Take a result like 136-06-600. The first three digits, 136, are the open patti. The last three, 600, are the close patti. The two in the middle, 06, are the jodi. The jodi isn't drawn on its own, it comes out of the two pattis, which is the next part."
+        ]
+      },
+      {
+        "title": "How the Jodi Is Made",
+        "paragraphs": [
+          "The jodi takes one digit from each patti.",
+          "Add the open patti: 1 + 3 + 6 = 10, keep the last digit, 0.",
+          "Add the close patti: 6 + 0 + 0 = 6, keep the last digit, 6.",
+          "Put them together and the jodi is 06. That's why, before the close comes, the result shows as 136-0*-***, the first digit is known and the second is still waiting."
+        ]
+      },
+      {
+        "title": "Finding a Day in the Chart",
+        "paragraphs": [
+          "Every box sits in a weekly row that runs Monday to Sunday, with that week's dates down the left. Land on any date by finding its week on the left, then moving across to the day you want. Want one weekday on its own, like every Friday? Stay in that column and read top to bottom."
+        ]
+      }
+    ]
+  },
+  "Sridevi Old Chart and Record": {
+    "paragraphs": [
+      "The dated Sridevi Day archive starts on 5 March 2018 and contains over 3,000 recorded entries. Some historical dates remain unverified and are left as gaps.",
+      "Some dates have confirmed no-result records; others are missing or unverified. A missing entry does not establish a holiday. The imported archive includes an explicit closure range from 12 October to 22 November 2020. Confirmed no-result days use stars; unverified historical cells show a dash.",
+      "Older years aren't hidden away. Pick any year from the bar above a chart and it loads that full year, week by week."
+    ]
+  },
+  "How We Collect and Check Every Result": {
+    "paragraphs": [
+      "New live results require source agreement and arithmetic checks. These checks reduce some errors but cannot guarantee independent reporting or perfect accuracy. Historical entries have varying levels of supporting evidence.",
+      "First, new live numbers must agree across the two approved Day sources. A shared open can be saved first; the close remains unknown until both sources corroborate it.",
+      "Second, the patti has to be a valid three-digit figure. Anything malformed is held back rather than published.",
+      "Third, the jodi has to add up. Its two digits must follow from the open and close pattis. Inconsistent numbers are withheld; the previous saved declaration stays visible with its actual date."
+    ]
+  },
+  "Sridevi Chart FAQs": {
+    "paragraphs": [
+      "When does the Sridevi day result come?",
+      "The configured watch times are 11:35 AM for the open and 12:35 PM for the close, in IST. Source publication can be delayed. The card refreshes automatically while visible and keeps the last verified declaration under its actual date.",
+      "I searched \"Sridevi\" but got the night result. Why?",
+      "Because two markets share the name. The one on this page is the day market, drawn before noon. \"Sridevi Night\" is a different, later draw with its own numbers. If your result was from the evening, you want the night chart instead.",
+      "Panel, patti, pana, which is the real name?",
+      "All of them. They're regional names for the same three-digit figure. Every result carries two: one at the open, one at the close.",
+      "Why are some boxes empty with stars?",
+      "Stars mark a confirmed no-result entry. A dash marks missing or unverified data; future dates stay empty. We do not assume a fixed holiday calendar or turn an unavailable source into a closure.",
+      "Can this chart tell me tomorrow's number?",
+      "No. Each day's result stands on its own and owes nothing to the days before it. This page is a record of what was declared, not a place for tips or predictions."
+    ]
+  }
+}

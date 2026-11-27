@@ -1,0 +1,15 @@
+node_modules/
+.npm-cache/
+.vercel/
+.local/
+dist/
+test-results/
+release/
+audit/
+generated/*
+!generated/build.json
+!generated/live-seed.json
+.env*
+!.env.example
+.dev.vars*
+*.log

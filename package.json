@@ -1,0 +1,33 @@
+{
+  "name": "sridevi-charts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "sources:check": "node scripts/check-sources.mjs",
+    "verify:production": "node --env-file-if-exists=.env.local scripts/verify-production.mjs",
+    "db:setup": "node --env-file-if-exists=.env.local scripts/setup-database.mjs",
+    "test:vercel": "node --test tests/vercel.test.mjs",
+    "preview:runtime": "node --env-file-if-exists=.env.local scripts/preview.mjs --runtime",
+    "test:deployment": "node scripts/check-vercel-build.mjs",
+    "preview:automatic": "node scripts/preview.mjs --auto",
+    "setup:local": "node scripts/prepare-env.mjs",
+    "ready:check": "node --env-file-if-exists=.env.local scripts/check-ready.mjs",
+    "results:trigger": "node --env-file-if-exists=.env.local scripts/trigger-update.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.5.16",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.56.0"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.1"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}

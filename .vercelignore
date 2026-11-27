@@ -1,0 +1,11 @@
+node_modules
+.npm-cache
+.env*
+.dev.vars*
+.local
+audit
+fixtures
+test-results
+tests
+docs
+*.log

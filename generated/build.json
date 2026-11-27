@@ -1,0 +1,17 @@
+{
+  "version": "92cb6919dc965860",
+  "dataVersion": "ee75d7bb8c4d4ef4",
+  "latest": "2026-11-26",
+  "manifest": {
+    "2018": "/chart-data/2018-e1d18e9947f853cd.json",
+    "2019": "/chart-data/2019-294d4864e399b4ca.json",
+    "2020": "/chart-data/2020-09c9fc301d3ce42f.json",
+    "2021": "/chart-data/2021-340414e12a5ff8bf.json",
+    "2022": "/chart-data/2022-1e5b5ec5bad7a3a7.json",
+    "2023": "/chart-data/2023-18a0a27f515b6eda.json",
+    "2024": "/chart-data/2024-ee5bb6ff9b352130.json",
+    "2025": "/chart-data/2025-fed52e9dfba629e7.json",
+    "2026": "/chart-data/2026-18f0b4d32cba52a6.json",
+    "2027": "/chart-data/2027-cb2849afbbdc9907.json"
+  }
+}
